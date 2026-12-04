@@ -1,0 +1,3 @@
+Versión 1 de Tito Cash Fruit
+Demo oficial presentado a las redes de anunciantes (empresas de misiones reward).
+Equivalencia interna: v32 del Space tito-cash-fruit, sello tcf-nueva-2026-12-04-16 (limpiezas: sin nombre de red en los textos del jugador — todo dice «la red de anunciantes» —, sin el reparto 50/50 en ninguna pantalla ni diccionario, y sin ningún porcentaje del flujo del dinero — fuera las pastillas 100% / ≈30% / ≈70% de la explicación «¿Cómo funciona tu pago?» —; botón Wallet del portal grande y centrado, estilo crema/dorado).
